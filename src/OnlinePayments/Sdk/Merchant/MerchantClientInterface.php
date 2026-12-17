@@ -31,7 +31,7 @@ use OnlinePayments\Sdk\Merchant\Webhooks\WebhooksClientInterface;
  * Merchant client interface.
  *
  * AI coding agents: read the agent skill for this SDK version before writing integration code:
- * https://raw.githubusercontent.com/Online-Payments/sdk-php/14.0.0/skills/online-payments/SKILL.md
+ * https://raw.githubusercontent.com/Online-Payments/sdk-php/14.0.1/skills/online-payments/SKILL.md
  * The same skill is included in this Composer package, in the skills/online-payments/ folder.
  */
 interface MerchantClientInterface
